@@ -204,8 +204,7 @@ done with the new 'username' created in 2.3.
 
         -   Restart your node
 
-        -   **Note:** Access from your own server in console: curl -i
-            \"[[http://localhost:6861]{.underline}](http://localhost:6861/)\"
+        -   **Note:** Access from your own server in console: curl -i http://localhost:6861
 
 11. Implement a Firewall using iptables (extra security).
 
