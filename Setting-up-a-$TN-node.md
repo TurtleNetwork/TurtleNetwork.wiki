@@ -164,10 +164,7 @@ done with the new 'username' created in 2.3.
     TN-all-0.10.8.jar TN-mainnet.conf & let the blockchain download
     fully. **PS**: you can run the java command in a tmux session.
 
-7.  Browse to
-    [[https://explorer.blackturtle.eu/peers]{.underline}](https://explorer.black
-turtle.eu/peers)
-    & confirm your node is listed.
+7.  Browse to https://explorer.blackturtle.eu/peers & confirm your node is listed.
 
 8.  Edit the TN-mainnet.conf file in /opt/turtle;
 
