@@ -133,7 +133,7 @@ done with the new 'username' created in 2.3.
         -   Wallet Password:
 
         -   In Wallet, navigate to the 'Backup' item in the top-right
-            section, click the record your 'ENCODED SEED' which will be
+            section, click, then record your 'ENCODED SEED' which will be
             used later.
 
         -   Logout of wallet
