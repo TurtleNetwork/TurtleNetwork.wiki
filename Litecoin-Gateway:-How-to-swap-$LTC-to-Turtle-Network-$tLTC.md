@@ -11,6 +11,6 @@ https://litecoingw.blackturtle.eu/static/#/address-factory
 * Step 2: Click ‘Create’, which will request a Litecoin address for the Gateway. 
 * Step 3: Perform a Litecoin transaction and transfer the required amount of Litecoin (LTC) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of Litecoin (LTC) assets to your Turtle Network wallet address.
 ### 2. Turtle Network to $LTC transaction;
-You need to perform a Turtle Network transaction of the Litecoin ($tLTC) asset to the Waves Gateway address 
+You need to perform a Turtle Network transaction of the Litecoin ($tLTC) asset to the Litecoin Gateway address 
    “3JnNnw91XQr3pDmpGWud9xGfz9hEF1hSTfG” with the destination Litecoin ($LTC) wallet address included as an 
    attachment.
