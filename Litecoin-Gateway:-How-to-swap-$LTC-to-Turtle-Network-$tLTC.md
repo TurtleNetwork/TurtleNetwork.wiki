@@ -1,0 +1,16 @@
+# Swap $LTC to Turtle Network $tLTC and visa versa
+## Fees<br>
+LTC: 0.006LTC<br>
+(0.002LTC for tx)<br>
+(0.004LTC for gateway)<br>
+## Website<br>
+https://litecoingw.blackturtle.eu/static/#/address-factory
+## English
+### 1. $LTC to Turtle Network transaction;
+* Step 1: Please insert the Turtle Network wallet address, the Litecoin (LTC) asset will be transferred to, in the ‘TurtleNetwork Address’ section.
+* Step 2: Click ‘Create’, which will request a Litecoin address for the Gateway. 
+* Step 3: Perform a Litecoin transaction and transfer the required amount of Litecoin (LTC) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of Litecoin (LTC) assets to your Turtle Network wallet address.
+### 2. Turtle Network to $LTC transaction;
+You need to perform a Turtle Network transaction of the Litecoin ($tLTC) asset to the Waves Gateway address 
+   “3JnNnw91XQr3pDmpGWud9xGfz9hEF1hSTfG” with the destination Litecoin ($LTC) wallet address included as an 
+   attachment.
