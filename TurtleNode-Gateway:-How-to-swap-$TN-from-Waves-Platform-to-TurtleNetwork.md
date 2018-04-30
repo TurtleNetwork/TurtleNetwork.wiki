@@ -1,4 +1,4 @@
-# Swap Waves for TurtleNetwork and visa versa
+# Swap $TN from Waves Platform to TurtleNetwork and visa versa
 ## Fees<br>
 TN 0.09TN<br>
 (0.04TN for tx)<br>
