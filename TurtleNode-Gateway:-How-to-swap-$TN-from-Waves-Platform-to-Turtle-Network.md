@@ -1,8 +1,8 @@
 # Swap $TN from Waves Platform to Turtle Network and visa versa
 ## Fees<br>
 Total 0.09 TN<br>
-(0.04 TN for tx)<br>
-(0.05 TN for gateway)<br>
+(0.04 TN for network fee)<br>
+(0.05 TN for gateway fee)<br>
 ## Website<br>
 https://gateway.blackturtle.eu
 ## English
