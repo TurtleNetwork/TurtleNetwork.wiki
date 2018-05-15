@@ -11,6 +11,6 @@ https://wavesgateway.blackturtle.eu
 * Step 2: Click ‘Create’, which will request a Waves address for the Gateway. 
 * Step 3: Perform a Waves transaction and transfer the required amount of Waves (Waves) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of Waves (tWaves) assets to your Turtle Network wallet address.
 ### 2. Turtle Network to $Waves transaction;
-You need to perform a Turtle Network transaction of the Waves (tWaves) asset to the Litecoin Gateway address 
+You need to perform a Turtle Network transaction of the Waves (tWaves) asset to the Waves Gateway address 
    “3JbpUeiV6BN9k2cMccKE5LZrrQ8wN44pxWy” with the destination Waves (Waves) wallet address included as an 
    attachment.
