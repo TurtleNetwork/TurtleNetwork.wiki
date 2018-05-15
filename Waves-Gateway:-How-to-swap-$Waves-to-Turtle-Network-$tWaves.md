@@ -1,8 +1,8 @@
 # Swap $Waves to Turtle Network $tWaves and visa versa
 ## Fees<br>
 Waves: 0.001Waves<br>
-(0.002Waves for tx)<br>
-(0.008LTC for gateway)<br>
+(0.002 Waves for tx)<br>
+(0.008 Wavesfor gateway)<br>
 ## Website<br>
 https://wavesgateway.blackturtle.eu
 ## English
