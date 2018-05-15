@@ -1,8 +1,8 @@
 # Swap $LTC to Turtle Network $tLTC and visa versa
 ## Fees<br>
-LTC: 0.006LTC<br>
-(0.002LTC for tx)<br>
-(0.004LTC for gateway)<br>
+Total: 0.006 LTC<br>
+(0.002 LTC for tx)<br>
+(0.004 LTC for gateway)<br>
 ## Website<br>
 https://litecoingw.blackturtle.eu
 ## English
