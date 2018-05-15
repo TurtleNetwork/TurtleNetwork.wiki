@@ -1,6 +1,6 @@
 # Swap $Waves to Turtle Network $tWaves and visa versa
 ## Fees<br>
-Waves: 0.001 Waves<br>
+Total: 0.001 Waves<br>
 (0.002 Waves for tx)<br>
 (0.008 Waves for gateway)<br>
 ## Website<br>
