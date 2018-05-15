@@ -4,7 +4,7 @@ LTC: 0.006LTC<br>
 (0.002LTC for tx)<br>
 (0.004LTC for gateway)<br>
 ## Website<br>
-https://litecoingw.blackturtle.eu/static/#/address-factory
+https://litecoingw.blackturtle.eu
 ## English
 ### 1. $LTC to Turtle Network transaction;
 * Step 1: Please insert the Turtle Network wallet address, the Litecoin (LTC) asset will be transferred to, in the ‘TurtleNetwork Address’ section.
