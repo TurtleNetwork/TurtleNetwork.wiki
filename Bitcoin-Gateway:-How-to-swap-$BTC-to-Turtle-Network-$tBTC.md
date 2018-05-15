@@ -1,6 +1,6 @@
 # Swap $BTC to Turtle Network $tBTC and visa versa
 ## Fees<br>
-BTC: 0.006 BTC<br>
+Total: 0.006 BTC<br>
 (0.005 BTC for tx)<br>
 (0.001 BTC for gateway)<br>
 ## Website<br>
