@@ -1,4 +1,4 @@
-# Swap $LTC to Turtle Network $tLTC and visa versa
+# Swap $LTC to Turtle Network $tLTC and vice versa
 ## Fees<br>
 Total: 0.006 LTC<br>
 (0.002 LTC for network fee)<br>
