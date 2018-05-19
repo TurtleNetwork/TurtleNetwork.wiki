@@ -21,11 +21,11 @@ All you need to edit is the appFastNG.js and masspayment.js
     `address: 'Your node address',`
     `alias: 'Your node alias',`
     `startBlockHeight: 1,`
-    `endBlock: 47342,` // put here the block height you want to calculate the payment distribution
+    `endBlock: 47342, // put here the block height you want to calculate the payment distribution`
     `distributableWfnPerBlock: 0,`
-    `filename: 'payments.json',` // put here the file name where the payments needs to be written
-    `node: 'http://0.0.0.0/',` // put here the address of REST API
-    `percentageOfFeesToDistribute: 90,` // put here the percentage of fees you want to distribute
+    `filename: 'payments.json', // put here the file name where the payments needs to be written`
+    `node: 'http://0.0.0.0/', // put here the address of REST API`
+    `percentageOfFeesToDistribute: 90, // put here the percentage of fees you want to distribute`
     `blockStorage: 'blocks.json'`
 `};`
 
@@ -88,6 +88,24 @@ to
             });
         ...
 ## Editing masspayment.js ##
+
+Change the configuration as follows:
+
+var config = {
+    filename: 'payments.json', // put the file name where payments have been written.
+    node: 'http://0.0.0.0', // put the IP address of your REST API node
+    apiKey: '', // put your secret API Key
+    feeAssetId: null,
+    fee: 2000000 // put 2000000 (0.02 TN)
+};
+
+# Send payments
+
+node appFastNG.js
+node checkPaymentsFile.js (will give a reference to Waves but ignore, we will change it later)
+>>> Check if the total of $TN distributed make sense
+node massPayment.js
+
 
 
  
