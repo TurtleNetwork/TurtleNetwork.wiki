@@ -3,11 +3,11 @@
 _Created by frigobar, modified by Sunchaser_
 
 1. Install Node.js ([https://nodejs.org/en/](https://nodejs.org/en/))
-2. Go and dowwnload to ([https://github.com/jansenmarc/WavesLPoSDistributer])
+2. Download the WavesLPoSDistributer ([https://github.com/jansenmarc/WavesLPoSDistributer](https://github.com/jansenmarc/WavesLPoSDistributer))
 3. Unzip the archive in the directory /home/(username) folder in your VPS
-4. mkdir node_modules (In that same Folder you put the files create Folder node_modules)
+4. cd /home/(username); mkdir node_modules
 5. cd node_modules
-6. npm install (NPM you install as user inside that Folder)
+6. npm install
 
 # Editing files
 
@@ -17,87 +17,89 @@ All you need to edit is the appFastNG.js and masspayment.js
 
 **Modify the configuration as follows:**
 
-`var config = {`
-    `address: 'Your node address',`
-    `alias: 'Your node alias',`
-    `startBlockHeight: 1,`
-    `endBlock: 47342, // put here the block height you want to calculate the payment distribution`
-    `distributableWfnPerBlock: 0,`
-    `filename: 'payments.json', // put here the file name where the payments needs to be written`
-    `node: 'http://0.0.0.0/', // put here the address of REST API`
-    `percentageOfFeesToDistribute: 90, // put here the percentage of fees you want to distribute`
-    `blockStorage: 'blocks.json'`
+`var config = {`\
+    `address: 'Your node address',`\
+    `alias: 'Your node alias',`\
+    `startBlockHeight: 1,`\
+    `endBlock: 47342, // put here the block height you want to calculate the payment distribution`\
+    `distributableWfnPerBlock: 0,`\
+    `filename: 'payments.json', // put here the file name where the payments needs to be written`\
+    `node: 'http://0.0.0.0/', // put here the address of REST API`\
+    `percentageOfFeesToDistribute: 90, // put here the percentage of fees you want to distribute`\
+    `blockStorage: 'blocks.json'`\
 `};`
 
 **Change the following line (102):**
 
 `if (transaction.type === 8 && (transaction.recipient === config.address || transaction.recipient === "address:" + config.address || transaction.recipient === 'alias:W:' + config.alias)) {`
 
-to:
+to
 
 `if (transaction.type === 8 && (transaction.recipient === config.address || transaction.recipient === "address:" + config.address || transaction.recipient === 'alias:L:' + config.alias)) {`
 
 **Change the following line (111):**
 
-` if (transaction.fee < 10 * Math.pow(10, 8)) {`
-                    `wavesFees += transaction.fee;`
+` if (transaction.fee < 10 * Math.pow(10, 8)) {`\
+                    `wavesFees += transaction.fee;`\
                 `}`
 
 to
 
-` if (transaction.fee < 1001 * Math.pow(10, 8)) {`
-                    `wavesFees += transaction.fee;`
+` if (transaction.fee < 1001 * Math.pow(10, 8)) {`\
+                    `wavesFees += transaction.fee;`\
                 `}`
-
 
 **Change the following line (208):**
 
- `if (block.height >= 805000) {`
-        `fee = block.wavesFees * 0.4 + block.previousBlockWavesFees * 0.6;`
-    `} else {`
-        `fee = block.wavesFees`
+ `if (block.height >= 805000) {`\
+        `fee = block.wavesFees * 0.4 + block.previousBlockWavesFees * 0.6;`\
+    `} else {`\
+        `fee = block.wavesFees`\
     `}`
 
 to
 
-` if (block.height >= 8000 ) {`
-        `fee = block.wavesFees * 0.4 + block.previousBlockWavesFees * 0.6;`
-    `} else {`
-        `fee = block.wavesFees`
+` if (block.height >= 8000 ) {`\
+        `fee = block.wavesFees * 0.4 + block.previousBlockWavesFees * 0.6;`\
+    `} else {`\
+        `fee = block.wavesFees`\
     `}`
 
 **Change the following lines(242):**
 
- if (payment > 0) {
-            transactions.push({
-                "amount": Number(Math.round(payments[address])),
-                "fee": 0,
-                "sender": config.address,
-                "attachment": "",
-                "recipient": address
-            });
-        ...
+` if (payment > 0) {`\
+            `transactions.push({`\
+                `"amount": Number(Math.round(payments[address])),`\
+                `"fee": 0,`\
+                `"sender": config.address,`\
+                `"attachment": "",`\
+                `"recipient": address`\
+            `});`
+        `...`
 
- if (payment > 0) {
-            transactions.push({
-                "amount": Number(Math.round(payments[address])),
-                "fee": 2000000,
-                "sender": config.address,
-                "attachment": "",
-                "recipient": address
-            });
-        ...
-## Editing masspayment.js ##
+to
+
+` if (payment > 0) {`\
+            `transactions.push({`\
+                `"amount": Number(Math.round(payments[address])),`\
+                `"fee": 2000000,`\
+                `"sender": config.address,`\
+                `"attachment": "",`\
+                `"recipient": address`\
+            `});`\
+        `...`
+
+## Editing masspayment.js
 
 Change the configuration as follows:
 
-var config = {
-    filename: 'payments.json', // put the file name where payments have been written.
-    node: 'http://0.0.0.0', // put the IP address of your REST API node
-    apiKey: '', // put your secret API Key
-    feeAssetId: null,
-    fee: 2000000 // put 2000000 (0.02 TN)
-};
+`var config = {`\
+    `filename: 'payments.json', // put the file name where payments have been written.`\
+    `node: 'http://0.0.0.0', // put the IP address of your REST API node`\
+    `apiKey: '', // put your secret API Key`\
+    `feeAssetId: null,`\
+    `fee: 2000000 // put 2000000 (0.02 TN)`\
+`};`
 
 # Send payments
 
