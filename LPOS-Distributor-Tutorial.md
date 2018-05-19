@@ -11,7 +11,7 @@ _Created by frigobar, modified by Sunchaser_
 
 # Editing files
 
-All you need to edit is the appFastNG.js and masspayment.js
+All you need to edit is the appFastNG.js and masspayment.js:
 
 ## Editing appFastNG.js
 
@@ -103,12 +103,10 @@ Change the configuration as follows:
 
 # Send payments
 
-node appFastNG.js\
-node checkPaymentsFile.js (will give a reference to Waves but ignore, we will change it later)\
-** Note: Check if the total of $TN distributed make sense**\
-node massPayment.js\
+node appFastNG.js
 
+node checkPaymentsFile.js (will give a reference to Waves but ignore, we will change it later)
 
- 
+**Note: Check if the total of $TN distributed make sense**
 
-
+node massPayment.js
