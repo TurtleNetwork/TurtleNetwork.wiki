@@ -66,6 +66,29 @@ to
         `fee = block.wavesFees`
     `}`
 
+**Change the following lines(242):**
+
+ if (payment > 0) {
+            transactions.push({
+                "amount": Number(Math.round(payments[address])),
+                "fee": 0,
+                "sender": config.address,
+                "attachment": "",
+                "recipient": address
+            });
+        ...
+
+ if (payment > 0) {
+            transactions.push({
+                "amount": Number(Math.round(payments[address])),
+                "fee": 2000000,
+                "sender": config.address,
+                "attachment": "",
+                "recipient": address
+            });
+        ...
+## Editing masspayment.js ##
+
 
  
 
