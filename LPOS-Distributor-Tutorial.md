@@ -29,7 +29,7 @@ All you need to edit is the appFastNG.js and masspayment.js:
     `blockStorage: 'blocks.json'`\
 `};`
 
-**Change the following line (102):**
+**Changing Network from W to L. Change the following line (102):**
 
 `if (transaction.type === 8 && (transaction.recipient === config.address || transaction.recipient === "address:" + config.address || transaction.recipient === 'alias:W:' + config.alias)) {`
 
@@ -37,7 +37,7 @@ to
 
 `if (transaction.type === 8 && (transaction.recipient === config.address || transaction.recipient === "address:" + config.address || transaction.recipient === 'alias:L:' + config.alias)) {`
 
-**Change the following line (111):**
+**Setting the correct Fee for token creation. Change the following line (111):**
 
 ` if (transaction.fee < 10 * Math.pow(10, 8)) {`\
                     `wavesFees += transaction.fee;`\
@@ -49,7 +49,7 @@ to
                     `wavesFees += transaction.fee;`\
                 `}`
 
-**Change the following line (208):**
+**Setting the correct block height when NG was approved. Change the following line (208):**
 
  `if (block.height >= 805000) {`\
         `fee = block.wavesFees * 0.4 + block.previousBlockWavesFees * 0.6;`\
@@ -65,7 +65,15 @@ to
         `fee = block.wavesFees`\
     `}`
 
-**Change the following lines(242):**
+**Setting correct first block with Lease. Change the following line (131)**
+
+`    var firstBlockWithLeases = 462000;`
+
+with
+
+`    var firstBlockWithLeases = 1;`
+
+**Setting correct fee. Change the following lines(242):**
 
 ` if (payment > 0) {`\
             `transactions.push({`\
