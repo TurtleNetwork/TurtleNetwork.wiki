@@ -1,8 +1,8 @@
 # Swap $BTC to Turtle Network $tBTC and vice versa
 ## Fees<br>
-Total: 0.0003 BTC<br>
-(0.00002 BTC for network fee)<br>
-(0.00028 BTC for gateway fee)<br>
+Total: 0.0005 BTC<br>
+(0.00014 BTC for network fee)<br>
+(0.00036 BTC for gateway fee)<br>
 ## Website<br>
 https://bitcoingw.blackturtle.eu
 ## English
