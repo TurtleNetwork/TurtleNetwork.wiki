@@ -29,10 +29,6 @@ All you need to edit is the appFastNG.js and masspayment.js:
     `blockStorage: 'blocks.json'`\
 `};`
 
-**Edit checkPaymentsFile.js (44):**
-
- `name: 'TN'`
-
 **Changing Network from W to L. Change the following line (102):**
 
 `if (transaction.type === 8 && (transaction.recipient === config.address || transaction.recipient === "address:" + config.address || transaction.recipient === 'alias:W:' + config.alias)) {`
@@ -112,6 +108,10 @@ Change the configuration as follows:
     `feeAssetId: null,`\
     `fee: 2000000 // put 2000000 (0.02 TN)`\
 `};`
+
+##Edit checkPaymentsFile.js (44):**
+
+ `name: 'TN'`
 
 # Send payments
 
