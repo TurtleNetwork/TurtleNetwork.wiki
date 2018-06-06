@@ -109,7 +109,7 @@ Change the configuration as follows:
     `fee: 2000000 // put 2000000 (0.02 TN)`\
 `};`
 
-##Edit checkPaymentsFile.js (44):**
+##Edit checkPaymentsFile.js (44):
 
  `name: 'TN'`
 
