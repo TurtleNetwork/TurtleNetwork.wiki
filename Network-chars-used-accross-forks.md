@@ -7,3 +7,4 @@
 * U = Waves-hacknet1
 * W = Waves (and some fork)
 * X = TurtleNetwork-testnet
+* l = TurtleNetwork testnet
