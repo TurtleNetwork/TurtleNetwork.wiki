@@ -115,10 +115,10 @@ done with the new 'username' created in 2.3.
 
 3.  Get the required files & configuration;
 
-    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.10.8/TN-all-0.10.8.jar` (replace \*0.10.8.jar with the latest .jar version)
+    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.10.10/TN-all-0.10.10.jar` (replace \*0.10.10.jar with the latest .jar version, currently last version, date 10/06/2018)
 
     -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.10.8/TN-mainnet.conf`
-        (replace \*0.10.8 with the latest version)
+        (replace \*0.10.8 with the latest version, currently last version, date 10/06/2018)
 
 4.  Create a wallet on the Turtle Network;
 
