@@ -161,7 +161,7 @@ done with the new 'username' created in 2.3.
             -   remove the '\#' then change seed = \"\" to your ENCODED
                 SEED noted in section 4.4.
 
-6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.10.8.jar TN-mainnet.conf` & let the blockchain download
+6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.10.10.jar TN-mainnet.conf` & let the blockchain download
     fully. <br>
  **PS**: you can run the java command in a tmux (http://manpages.ubuntu.com/manpages/xenial/man1/tmux.1.html) or screen (https://help.ubuntu.com/community/Screen) session.
 
@@ -281,10 +281,10 @@ done with the new 'username' created in 2.3.
 
 3.  Get the updated files & configuration
 
-    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.10.8/TN-all-0.10.8.jar` (replace *0.10.8.jar with the latest .jar version)
+    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.10.10/TN-all-0.10.10.jar` (replace *0.10.10.jar with the latest .jar version, currently last version, date 10/06/2018)
 
     -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.10`
-`.8/TN-mainnet.conf` (replace *0.10.8 with the latest version)
+`.8/TN-mainnet.conf` (replace *0.10.8 with the latest version, currently last version, date 10/06/2018)
 
         -   **Note.** Best to manually review for the changes in the
             TN-mainnet.conf than overwriting, as you would need to redo
@@ -296,7 +296,7 @@ done with the new 'username' created in 2.3.
 
     -   `kill -9 PID` (replace PID with your the required process number)
 
-5.  Start the node with the new configuration files: `java -jar TN-all-0.10.8.jar TN-mainnet.conf` (replace TN-all-0.10.8.jar with
+5.  Start the node with the new configuration files: `java -jar TN-all-0.10.10.jar TN-mainnet.conf` (replace TN-all-0.10.10.jar with
     the latest downloaded version)
 
 **Other Useful Information**
