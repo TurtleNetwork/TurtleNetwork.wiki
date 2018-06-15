@@ -122,3 +122,6 @@ node checkPaymentsFile.js (will give a reference to Waves but ignore, we will ch
 **Note: Check if the total of $TN distributed make sense**
 
 node massPayment.js
+
+# Forked LPOSDISTRIBUTOR
+https://github.com/BoxiGod/TurtleNetworkLPoSDistributer
