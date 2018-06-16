@@ -17,7 +17,7 @@ All you need to edit is the appFastNG.js and masspayment.js:
 
 **Modify the configuration as follows:**
 
-The followin configuration shows calculating payments from block 1 to block 47342. On the second payments, you would put 47342 as startBlockHeight and the max Block Height discovered at payment time for endBlock.
+The following configuration shows calculating payments from block 1 to block 47342. On the second payments, you would put 47342 as startBlockHeight and the max Block Height discovered at payment time for endBlock.
 
 `var config = {`\
     `address: 'Your node address',`\
