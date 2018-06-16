@@ -17,11 +17,13 @@ All you need to edit is the appFastNG.js and masspayment.js:
 
 **Modify the configuration as follows:**
 
+The followin configuration shows calculating payments from block 1 to block 47342. On the second payments, you would put 47342 as startBlockHeight and the max Block Height discovered at payment time for endBlock.
+
 `var config = {`\
     `address: 'Your node address',`\
     `alias: 'Your node alias',`\
-    `startBlockHeight: 1,`\
-    `endBlock: 47342, // put here the block height you want to calculate the payment distribution`\
+    `startBlockHeight: 1,`\ // put here the block height you want to start the payment calculation from
+    `endBlock: 47342, // put here the block height you want to calculate the payment distribution to`\
     `distributableWfnPerBlock: 0,`\
     `filename: 'payments.json', // put here the file name where the payments needs to be written`\
     `node: 'http://0.0.0.0/', // put here the address of REST API`\
