@@ -1,6 +1,6 @@
 # Swap $BTC to Turtle Network $tBTC and vice versa
 ## Fees<br>
-Total: 0.0005 BTC<br>
+Total: 0.0005 BTC Only on Withdraw<br>
 (0.00014 BTC for network fee)<br>
 (0.00036 BTC for gateway fee)<br>
 ## Website<br>
