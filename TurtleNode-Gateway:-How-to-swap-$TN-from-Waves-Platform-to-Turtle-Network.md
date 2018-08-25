@@ -1,6 +1,6 @@
 # Swap $TN from Waves Platform to Turtle Network and vice versa
 ## Fees<br>
-Total 0.09 TN<br>
+Total 0.09 TN By Withdraw and Deposit<br>
 (0.04 TN for network fee)<br>
 (0.05 TN for gateway fee)<br>
 ## Website<br>
