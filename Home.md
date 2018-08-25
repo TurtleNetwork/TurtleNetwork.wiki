@@ -4,6 +4,9 @@ Welcome to the TurtleNetwork wiki!
 2. [LTC](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Litecoin-Gateway:-How-to-swap-$LTC-to-Turtle-Network-$tLTC)
 3. [TN](https://github.com/BlackTurtle123/TurtleNetwork/wiki/TurtleNode-Gateway:-How-to-swap-$TN-from-Waves-Platform-to-Turtle-Network)
 4. [WAVES](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Waves-Gateway:-How-to-swap-$WAVES-to-Turtle-Network-$tWAVES)
+5. [BCH](https://github.com/BlackTurtle123/TurtleNetwork/wiki/BitcoinCash-Gateway:-How-to-swap-$BCH-to-Turtle-Network-$tBCH)
+6. [DOGE](https://github.com/BlackTurtle123/TurtleNetwork/wiki/DOGE-Gateway:-How-to-swap-$DOGE-to-Turtle-Network-$tDOGE)
+7. [Syscoin](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Syscoin-Gateway:-How-to-swap-$SYS-to-Turtle-Network-$tSYS)
 # Technical documentation and links
 1. [Developing on Turtle Network](https://github.com/BlackTurtle123/TurtleNetwork/wiki/How-to-develop-or-use-Turtle-Network)
 2. [LPOS Distributor](https://github.com/BlackTurtle123/TurtleNetwork/wiki/LPOS-Distributor-Tutorial)
