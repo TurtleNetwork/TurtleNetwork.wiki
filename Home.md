@@ -7,6 +7,8 @@ Welcome to the TurtleNetwork wiki!
 5. [BCH](https://github.com/BlackTurtle123/TurtleNetwork/wiki/BitcoinCash-Gateway:-How-to-swap-$BCH-to-Turtle-Network-$tBCH)
 6. [DOGE](https://github.com/BlackTurtle123/TurtleNetwork/wiki/DOGE-Gateway:-How-to-swap-$DOGE-to-Turtle-Network-$tDOGE)
 7. [SYS](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Syscoin-Gateway:-How-to-swap-$SYS-to-Turtle-Network-$tSYS)
+8. [DASH](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Dash-Gateway:-How-to-swap-$DASH-to-Turtle-Network-$tDASH)
+9. [WGR](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Wagerr-Gateway:-How-to-swap-$WGR-to-Turtle-Network-$tWGR)
 # Technical documentation and links
 1. [Developing on Turtle Network](https://github.com/BlackTurtle123/TurtleNetwork/wiki/How-to-develop-or-use-Turtle-Network)
 2. [LPOS Distributor](https://github.com/BlackTurtle123/TurtleNetwork/wiki/LPOS-Distributor-Tutorial)
