@@ -16,6 +16,8 @@ Document Creator/Editor: _@gordobtel on Telegram_ <br>
 
 [6. Other Useful Information](#other-useful-information)
 
+[7. Video tutorial](#Video)
+
 Introduction
 ============
 
@@ -303,3 +305,7 @@ done with the new 'username' created in 2.3.
 ===============================
 1.   Review the node log: `tail -f /home/youruser/TN/log/TN.log` (replace 'youruser')
 2.   Check if node has forged any blocks: `grep Forged and applied Block` /home/youruser/TN/log/TN.log (replace 'youruser')
+
+**Video**
+================================
+[Tutorial on node setup](https://www.youtube.com/watch?v=G8ICWvelEys&feature=youtu.be&a=)
