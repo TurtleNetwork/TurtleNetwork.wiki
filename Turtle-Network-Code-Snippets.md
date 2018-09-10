@@ -40,10 +40,10 @@ Generating;<br>
 
 Show All Balances;<br>
 `<?php`
-`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/ADDTurtleWalletADDRESS";`
                        `$response = file_get_contents($url);`
                        `$balans= json_decode($response, true);`
-					   `echo "Address:" ." ". substr_replace($balans["address"], '.', -8, 0) . "<br />\n";`
+					   `echo "Address:" ." ". $balans["address"] . "<br />\n";`
 					   `echo "Regular Balance:" ." ". substr_replace($balans["regular"], '.', -8, 0) . "<br />\n";`
 					   `echo "Generating Balance:" ." ". substr_replace($balans["generating"], '.', -8, 0) . "<br />\n";`
 					   `echo "Available Balance:" ." ". substr_replace($balans["available"], '.', -8, 0) . "<br />\n";`
