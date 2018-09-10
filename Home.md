@@ -14,3 +14,5 @@ Welcome to the TurtleNetwork wiki!
 2. [LPOS Distributor](https://github.com/BlackTurtle123/TurtleNetwork/wiki/LPOS-Distributor-Tutorial)
 3. [Setting up a node](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Setting-up-a-$TN-node)
 4. [Network chars/schemes used in waves and forks](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Network-chars-used-accross-forks)
+# Dev - Code Snippets
+1. [Turtle Network Code Snippets](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Turtle-Network-Code-Snippets)
