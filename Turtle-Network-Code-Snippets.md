@@ -8,7 +8,7 @@ Generating — the minimal effective for last 1000 blocks / balance gives you mi
 
 Regular;<br>
 `<?php`
-`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/ADDTurtleWalletADDRESS";`
                        `$response = file_get_contents($url);`
                        `$balans= json_decode($response, true);`
                        `echo substr_replace($balans["regular"], '.', -8, 0);`
@@ -16,7 +16,7 @@ Regular;<br>
 
 Available; <br>
 `<?php`
-`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/ADDTurtleWalletADDRESS";`
                        `$response = file_get_contents($url);`
                        `$balans= json_decode($response, true);`
                        `echo substr_replace($balans["available"], '.', -8, 0);`
@@ -24,7 +24,7 @@ Available; <br>
 
 Effective; <br>
 `<?php`
-`$url = "https://privatenode.blackturtle.eu/addresses/effectiveBalance/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+`$url = "https://privatenode.blackturtle.eu/addresses/effectiveBalance/ADDTurtleWalletADDRESS";`
                        `$response = file_get_contents($url);`
                        `$balans= json_decode($response, true);`
                        `echo substr_replace($balans["balance"], '.', -8, 0);`
@@ -32,7 +32,7 @@ Effective; <br>
 
 Generating;;
 `<?php`
-`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/ADDTurtleWalletADDRESS";`
                        `$response = file_get_contents($url);`
                        `$balans= json_decode($response, true);`
                        `echo substr_replace($balans["generating"], '.', -8, 0);`
