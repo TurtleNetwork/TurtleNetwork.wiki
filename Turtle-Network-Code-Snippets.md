@@ -1,0 +1,39 @@
+## Php code snippets to show different types of TN balances online ##
+
+Regular — that's how much TN you have, including those you leased;<br>
+Available — the same as regular only without TN you leased / balance you can lease and spend;<br>
+Effective — available plus those TN which is leased to you;<br>
+Generating — the minimal effective for last 1000 blocks / balance gives you mining power;<br>
+
+
+Regular;<br>
+`<?php`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+                       `$response = file_get_contents($url);`
+                       `$balans= json_decode($response, true);`
+                       `echo substr_replace($balans["regular"], '.', -8, 0);`
+`?>`
+
+Available; <br>
+`<?php`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+                       `$response = file_get_contents($url);`
+                       `$balans= json_decode($response, true);`
+                       `echo substr_replace($balans["available"], '.', -8, 0);`
+`?>`
+
+Effective; <br>
+`<?php`
+`$url = "https://privatenode.blackturtle.eu/addresses/effectiveBalance/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+                       `$response = file_get_contents($url);`
+                       `$balans= json_decode($response, true);`
+                       `echo substr_replace($balans["balance"], '.', -8, 0);`
+`?>`
+
+Generating;;
+`<?php`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/3Je4mC5SXP7eQ39WmhdHS8PDKfgLNDbxdnF";`
+                       `$response = file_get_contents($url);`
+                       `$balans= json_decode($response, true);`
+                       `echo substr_replace($balans["generating"], '.', -8, 0);`
+`?>`
