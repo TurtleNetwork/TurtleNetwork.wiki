@@ -30,7 +30,7 @@ Effective; <br>
                        `echo substr_replace($balans["balance"], '.', -8, 0);`
 `?>`
 
-Generating;;
+Generating;
 `<?php`
 `$url = "https://privatenode.blackturtle.eu/addresses/balance/details/ADDTurtleWalletADDRESS";`
                        `$response = file_get_contents($url);`
