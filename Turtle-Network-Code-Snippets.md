@@ -37,3 +37,19 @@ Generating;
                        `$balans= json_decode($response, true);`
                        `echo substr_replace($balans["generating"], '.', -8, 0);`
 `?>`
+
+Show All Balances;
+`<?php`
+`$url = "https://privatenode.blackturtle.eu/addresses/balance/details/ADDTurtleWalletADDRESS";`
+                       `$response = file_get_contents($url);`
+                       `$balans= json_decode($response, true);`
+					   `echo "Address:" ." ". substr_replace($balans["address"], '.', -8, 0);`
+                       `echo "<br>";`
+					   `echo "Regular Balance:" ." ". substr_replace($balans["regular"], '.', -8, 0);`
+                       `echo "<br>";`
+					   `echo "Generating Balance:" ." ". substr_replace($balans["generating"], '.', -8, 0);`
+                       `echo "<br>";`
+					   `echo "Available Balance:" ." ". substr_replace($balans["available"], '.', -8, 0);`
+                       `echo "<br>";`
+					   `echo "Effective Balance:" ." ". substr_replace($balans["effective"], '.', -8, 0);`
+`?>`
