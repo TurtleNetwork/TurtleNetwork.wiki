@@ -277,16 +277,14 @@ done with the new 'username' created in 2.3.
 
 1.   Work from this directory: `cd /opt/turtle`;
 
-2.  Backup your current TN-mainnet.conf and .jar file: `cp`
-    `TN-mainnet.conf TN-mainnet.conf.backup` & do the same with the jar
+2.  Backup your current TN-mainnet.conf and .jar file: `cp TN-mainnet.conf TN-mainnet.conf.backup` & do the same with the jar
     file
 
-3.  Get the updated files & configuration
+3.  Get the updated files & configuration (Latest releases: https://github.com/BlackTurtle123/TurtleNetwork/releases)
 
-    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.10.10/TN-all-0.10.10.jar` (replace *0.10.10.jar with the latest .jar version, currently last version, date 10/06/2018)
+    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.13.6/TN-all-0.13.6.jar` (replace *0.13.6.jar with the latest .jar version)
 
-    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.10`
-`.8/TN-mainnet.conf` (replace *0.10.8 with the latest version, currently last version, date 10/06/2018)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.13.6/TN-mainnet.conf` (replace *0.13.6 with the latest version)
 
         -   **Note.** Best to manually review for the changes in the
             TN-mainnet.conf than overwriting, as you would need to redo
@@ -298,13 +296,13 @@ done with the new 'username' created in 2.3.
 
     -   `kill -9 PID` (replace PID with your the required process number)
 
-5.  Start the node with the new configuration files: `java -jar TN-all-0.10.10.jar TN-mainnet.conf` (replace TN-all-0.10.10.jar with
-    the latest downloaded version)
+5.  Start the node with the new configuration files: `java -jar TN-all-0.13.6.jar TN-mainnet.conf` (replace TN-all-0.13.6.jar with the latest downloaded version)
 
 **Other Useful Information**
 ===============================
 1.   Review the node log: `tail -f /home/youruser/TN/log/TN.log` (replace 'youruser')
 2.   Check if node has forged any blocks: `grep Forged and applied Block` /home/youruser/TN/log/TN.log (replace 'youruser')
+3.   Turtle Node Reporting: http://statistics.blackturtle.eu/nodes
 
 **Video**
 ===============================
