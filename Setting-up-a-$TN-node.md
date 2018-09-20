@@ -158,10 +158,10 @@ done with the new 'username' created in 2.3.
         -   \# Wallet settings section;
 
             -   change: password = \"ridetheTN!\" to your wallet
-                password set in section 3.4
+                password set in section 4.
 
             -   remove the '\#' then change seed = \"\" to your ENCODED
-                SEED noted in section 4.4.
+                SEED noted in section 4.
 
 6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.10.10.jar TN-mainnet.conf` & let the blockchain download
     fully. <br>
