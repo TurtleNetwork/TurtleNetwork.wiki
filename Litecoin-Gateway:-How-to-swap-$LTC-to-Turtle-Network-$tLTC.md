@@ -24,7 +24,7 @@ You need to perform a Turtle Network transaction of the Litecoin (tLTC) asset to
 
 * Langkah 3: Lakukan transaksi Litecoin dan transfer jumlah Litecoin (LTC) yang diperlukan ke alamat yang dihasilkan dicatat pada Langkah 2, Gateway akan mentransfer jumlah yang setara dengan aset Litecoin ($LTC) ke alamat dompet Turtle Network Anda.
 
-##  2. mengirim $LTC dari dompet/jaringan TurtleNetwork ke dompet/jaringan $LTC;
+##  2. Mengirim $LTC dari dompet/jaringan TurtleNetwork ke dompet/jaringan $LTC;
 
 Anda perlu melakukan transaksi Turtle Network dari Litecoin (tLTC) aset ke alamat Gateway Litecoin "3JnNnw91XQr3pDmpGWud9xGfz9hEF1hSTfG" dengan alamat dompet Litecoin (LTC) tujuan yang disertakan sebagai lampiran.
 
