@@ -16,3 +16,27 @@ Welcome to the TurtleNetwork wiki!
 4. [Network chars/schemes used in waves and forks](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Network-chars-used-accross-forks)
 # Dev - Code Snippets
 1. [Turtle Network Code Snippets](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Turtle-Network-Code-Snippets)
+
+Selamat datang ke wiki TurtleNetwork
+
+Gerbang
+
+1. BTC
+2. LTC
+3. TN
+4. WAVES
+5. BCH
+6. DOGE
+7. SYS
+8. DASH
+9. WGR
+
+Teknis dokumentasi dan tautan
+1. Pengembangan melalui Turtle Network
+2. Distribusi LPOS
+3. Membangun sebuah node
+4. Karakter jaringan / skema yang di pakai di waves dan forks
+
+Pengembangan - Cuplikan kode
+
+1. Cuplikan kode Turtle Network
