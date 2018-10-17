@@ -37,7 +37,7 @@ Total: 0.006 LTC<br>
 (0.004 LTC untuk biaya gerbang)<br>
 ## Situs Web<br>
 https://litecoingw.blackturtle.eu
-## English
+
 ### 1. Transaksi $LTC ke Turtle Network;
 * Langkah 1. Silahkan masukkan alamat dompet Turtle Network, aset Litecoin akan dipindahkan ke bagian 'alamat Turtle Network'.
 * Langkah 2. Klik 'Ciptakan'yang akan meminta sebuah alamat Litecoin untuk Gerbang.. 
