@@ -21,22 +21,22 @@ Selamat datang ke wiki TurtleNetwork
 
 Gerbang
 
-1. BTC
-2. LTC
-3. TN
-4. WAVES
-5. BCH
-6. DOGE
-7. SYS
-8. DASH
-9. WGR
+1. [BTC](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Bitcoin-Gateway:-How-to-swap-$BTC-to-Turtle-Network-$tBTC)
+2. [LTC](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Litecoin-Gateway:-How-to-swap-$LTC-to-Turtle-Network-$tLTC)
+3. [TN](https://github.com/BlackTurtle123/TurtleNetwork/wiki/TurtleNode-Gateway:-How-to-swap-$TN-from-Waves-Platform-to-Turtle-Network)
+4. [WAVES](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Waves-Gateway:-How-to-swap-$WAVES-to-Turtle-Network-$tWAVES)
+5. [BCH](https://github.com/BlackTurtle123/TurtleNetwork/wiki/BitcoinCash-Gateway:-How-to-swap-$BCH-to-Turtle-Network-$tBCH)
+6. [DOGE](https://github.com/BlackTurtle123/TurtleNetwork/wiki/DOGE-Gateway:-How-to-swap-$DOGE-to-Turtle-Network-$tDOGE)
+7. [SYS](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Syscoin-Gateway:-How-to-swap-$SYS-to-Turtle-Network-$tSYS)
+8. [DASH](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Dash-Gateway:-How-to-swap-$DASH-to-Turtle-Network-$tDASH)
+9. [WGR](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Wagerr-Gateway:-How-to-swap-$WGR-to-Turtle-Network-$tWGR)
 
-Teknis dokumentasi dan tautan
-1. Pengembangan melalui Turtle Network
-2. Distribusi LPOS
-3. Membangun sebuah node
-4. Karakter jaringan / skema yang di pakai di waves dan forks
+# Teknis dokumentasi dan tautan
+1. [Pengembangan melalui Turtle Network](https://github.com/BlackTurtle123/TurtleNetwork/wiki/How-to-develop-or-use-Turtle-Network)
+2. [Distribusi LPOS](https://github.com/BlackTurtle123/TurtleNetwork/wiki/LPOS-Distributor-Tutorial)
+3. [Membangun sebuah node](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Setting-up-a-$TN-node)
+4. [Karakter jaringan / skema yang di pakai di waves dan forks (https://github.com/BlackTurtle123/TurtleNetwork/wiki/Network-chars-used-accross-forks)
 
-Pengembangan - Cuplikan kode
+# Pengembangan - Cuplikan kode
 
-1. Cuplikan kode Turtle Network
+1. [Cuplikan kode Turtle Network](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Turtle-Network-Code-Snippets)
