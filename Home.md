@@ -19,8 +19,7 @@ Welcome to the TurtleNetwork wiki!
 
 Selamat datang ke wiki TurtleNetwork
 
-Gerbang
-
+# Gerbang
 1. [BTC](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Bitcoin-Gateway:-How-to-swap-$BTC-to-Turtle-Network-$tBTC)
 2. [LTC](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Litecoin-Gateway:-How-to-swap-$LTC-to-Turtle-Network-$tLTC)
 3. [TN](https://github.com/BlackTurtle123/TurtleNetwork/wiki/TurtleNode-Gateway:-How-to-swap-$TN-from-Waves-Platform-to-Turtle-Network)
@@ -35,7 +34,7 @@ Gerbang
 1. [Pengembangan melalui Turtle Network](https://github.com/BlackTurtle123/TurtleNetwork/wiki/How-to-develop-or-use-Turtle-Network)
 2. [Distribusi LPOS](https://github.com/BlackTurtle123/TurtleNetwork/wiki/LPOS-Distributor-Tutorial)
 3. [Membangun sebuah node](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Setting-up-a-$TN-node)
-4. [Karakter jaringan / skema yang di pakai di waves dan forks (https://github.com/BlackTurtle123/TurtleNetwork/wiki/Network-chars-used-accross-forks)
+4. [Karakter jaringan / skema yang di pakai di waves dan forks(https://github.com/BlackTurtle123/TurtleNetwork/wiki/Network-chars-used-accross-forks)
 
 # Pengembangan - Cuplikan kode
 
