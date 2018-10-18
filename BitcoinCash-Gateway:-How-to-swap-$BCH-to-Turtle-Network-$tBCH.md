@@ -6,7 +6,7 @@ Total: 0.0003 BCH Only on withdraw<br>
 ## Website<br>
 https://bchgw.blackturtle.eu
 
-# Swap $BCH to Turtle Network $tBCH and vice versa
+# Menukar $BCH ke Turtle Network dan sebaliknya
 ## Biaya<br>
 Total: Total: 0.0003 BCH hanya untuk penarikan<br>
 (0,0003 BCH untuk biaya jaringan)<br>
