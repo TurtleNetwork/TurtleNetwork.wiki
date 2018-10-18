@@ -16,32 +16,17 @@ https://gateway.blackturtle.eu
 * Step 3: Perform a Turtle Network transaction and transfer the required amount of TurtleNode (TN) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of TurtleNode (TN) assets to your Waves wallet address.
 
 ## Bahasa
-TurtleNode Gateway (Menjadi Contoh sekaligus penggunaan nyata (real use-case) bahwa token yg dibuat di Waves bisa memiliki jaringan sendiri/berpindah ke jaringan blockchain lain.
-
-Sebelum memindahkan token TurtleNode ($TN) dari Jaringan Waves ke Jaringan Turtle (TurtleNetwork)
-
-Buat terlebih dahulu alamat dompet TurtleNetwork di 
-
-https://turtlenetwork.blackturtle.eu
-
-dan jangan lupa untuk menyimpan SEED nya.
-
-### 1. Memindahkan Token TurtleNode (TN) dari Waves Network ke Turtle Network;
-
-Anda harus melakukan transaksi TurtleNode (TN) ke alamat waves Gateway "3PJ33ZasLyhLaFuK4gHGTFSQbpFBP5Entor" dengan melampirkan attachment alamat dompet Turtle Network tujuan yang sudah dibuat.
-
-### 2. Jaringan Turtle untuk transaksi Waves Network;
-
-Buka 
-
-https://gateway.blackturtle.eu/static/#/address-factory
-
-untuk merequest alamat Turtle Gateway Khusus
-
-* Langkah 1: Masukkan alamat dompet Waves kamu untuk menerima TurtleNode ($TN) kamu dari Jaringan Turtle.
-
-* Langkah 2: Klik 'Create’, yang akan generate alamat Turtle Network untuk Gateway.
-
-* Langkah 3: Lakukan transaksi Turtle Network dan transfer jumlah TurtleNode ($TN) yang diinginkan ke alamat TurtleNode yang di generate pada Langkah 2, Gateway akan mentransfer otomatis jumlah aset TurtleNode ($TN) yang sama ke alamat dompet Waves Anda (dipotong biaya transaksi).
-
-Selamat Mencoba
+# Menukar $TN dari platform Waves ke Turtle Network dan sebaliknya
+## Biaya<br>
+Total 0.09 TN untuk Penarikan dan Deposit<br>
+(0.04 TN untuk biaya jaringan)<br>
+(0.05 TN untuk biaya Gerbang)<br>
+## Situs web<br>
+https://gateway.blackturtle.eu
+## English
+### 1. Transaksi dari Waves Network ke Turtle Network;
+* Langkah 1. Silahkan masukkan alamat dompet Turtle Network, dimana aset Waves akan di pindahkan, ke bagian alamat Turtle Network.
+* Langkah 2. Klik ' Create' yang akan meminta alamat Waves untuk Gerbang.
+* Langkah 3. Lakukan suatu transaksi Waves dan pindahkan sejumlah aset Waves(WAVES) yang dibutuhkan ke alamat yang tercatat di langkah 2, Gerbang akan memindahkan setara jumlah aset Waves (tWAVES) ke alamat dompet Turtle Network anda.
+### 2. Transaksi dari Turtle Network ke Waves.;
+Kamu perlu melakukan sebuah transaksi dari aset Turtle Network ke alamat Gerbang Waves "3PJ33ZasLyhLaFuK4gHGTFSQbpFBP5Entor" dengan tujuan alamat dompet Turtle Network sebagai lampiran.
