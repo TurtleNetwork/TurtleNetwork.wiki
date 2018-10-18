@@ -23,7 +23,7 @@ Total 0.09 TN untuk Penarikan dan Deposit<br>
 (0.05 TN untuk biaya Gerbang)<br>
 ## Situs web<br>
 https://gateway.blackturtle.eu
-## English
+
 ### 1. Transaksi dari Waves Network ke Turtle Network;
 * Langkah 1. Silahkan masukkan alamat dompet Turtle Network, dimana aset Waves akan di pindahkan, ke bagian alamat Turtle Network.
 * Langkah 2. Klik ' Create' yang akan meminta alamat Waves untuk Gerbang.
