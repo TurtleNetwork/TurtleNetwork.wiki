@@ -117,7 +117,7 @@ done with the new 'username' created in 2.3.
 
 3.  Get the required files & configuration;
 
-    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.10.10/TN-all-0.10.10.jar` (replace \*0.10.10.jar with the latest .jar version, currently last version, date 10/06/2018)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.13.6/TN-all-0.13.6.jar` (replace \*0.13.6.jar with the latest .jar version, currently last version, date 10/06/2018)
 
     -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.10.8/TN-mainnet.conf`
         (replace \*0.10.8 with the latest version, currently last version, date 10/06/2018)
