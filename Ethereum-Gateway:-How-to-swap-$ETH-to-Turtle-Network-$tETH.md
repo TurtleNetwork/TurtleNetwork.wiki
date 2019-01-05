@@ -1,1 +1,14 @@
-https://github.com/BlackTurtle123/TurtleNetwork/wiki/Ethereum-Gateway:-How-to-swap-$ETH-to-Turtle-Network-$tETH
+# Swap $ETH to Turtle Network $tETH and vice versa
+## Fees<br>
+Total: 0.00041 ETH Only on Withdraw<br>
+## Website<br>
+https://ethgw.blackturtle.eu/static/#/address-factory
+## English
+### 1. $ETH to Turtle Network transaction;
+* Step 1: Please insert the Turtle Network wallet address, the Ethereum (ETH) asset will be transferred to, in the ‘TurtleNetwork Address’ section.
+* Step 2: Click ‘Create’, which will request an Ethereum address for the Gateway. 
+* Step 3: Perform an Ethereum transaction and transfer the required amount of Ethereum (ETH) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of Ethereum (tETH) assets to your Turtle Network wallet address.
+### 2. Turtle Network to $ETH transaction;
+You need to perform a Turtle Network transaction of the ETH (tETH) asset to the Ethereum Gateway address 
+   “3Jbrk85BjtVtEyrVLVVF7yWjKcnGPA6Rk5C” with the destination Ethereum (ETH) wallet address included as an 
+   attachment.
