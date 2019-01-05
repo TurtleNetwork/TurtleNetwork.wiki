@@ -1,6 +1,6 @@
 # Swap $ETH to Turtle Network $tETH and vice versa
 ## Fees<br>
-Total: 0.00041 ETH --- Only on Withdraw<br>
+Total: 0.00041 ETH --- Only on Withdrawls<br>
 ## Website<br>
 https://ethgw.blackturtle.eu/static/#/address-factory
 ## English
