@@ -117,10 +117,10 @@ done with the new 'username' created in 2.3.
 
 3.  Get the required files & configuration;
 
-    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.13.6/TN-all-0.13.6.jar` (replace \*0.13.6.jar with the latest .jar version, currently last version, date 10/06/2018)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.13.6/TN-all-0.13.6.jar` (replace \*0.13.6.jar with the latest .jar version)
 
     -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.10.8/TN-mainnet.conf`
-        (replace \*0.10.8 with the latest version, currently last version, date 10/06/2018)
+        (replace \*0.10.8 with the latest version)
 
 4.  Create a wallet on the Turtle Network;
 
@@ -163,7 +163,7 @@ done with the new 'username' created in 2.3.
             -   remove the '\#' then change seed = \"\" to your ENCODED
                 SEED noted in section 4.
 
-6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.10.10.jar TN-mainnet.conf` & let the blockchain download
+6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.13.6.jar TN-mainnet.conf` & let the blockchain download
     fully. <br>
  **PS**: you can run the java command in a tmux (http://manpages.ubuntu.com/manpages/xenial/man1/tmux.1.html) or screen (https://help.ubuntu.com/community/Screen) session.
 
