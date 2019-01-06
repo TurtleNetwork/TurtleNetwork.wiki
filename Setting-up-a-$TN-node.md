@@ -41,7 +41,7 @@ Full Node on the Turtle Network.
   \- Storage                                50GB (SSD preferred) <br>
   **Configuration;**                        | Static IP Required                              
   **Access;**                               | Root access required <br>
-  **TurtleNode (TN) required for a node**   | 1 000 TN <br>
+  **TurtleNetwork (TN) required for a node**   | 1 000 TN <br>
 
 2.  Fully patch the Operating System (OS): Login as 'root' and execute
     the following commands;
@@ -350,7 +350,7 @@ Catatan : Semua akses ke VPS lebih aman dilakukan melalui port 22 (SSH).
   \- Storage                                50GB (SSD preferred) <br>
   **Konfigurasi;**                        | IP statis dibutuhkan                              
   **Akses;**                               | akses akar dibutuhkan <br>
-Dibutuhkan TurtleNode (TN) untuk sebuah**   | 1 000 TN <br>
+Dibutuhkan TurtleNetwork (TN) untuk sebuah**   | 1 000 TN <br>
 
 2.  Penuhi tambalan Sistem Operasi: Masuk sebagai 'root' dan eksekusi perintah berikut;
 
