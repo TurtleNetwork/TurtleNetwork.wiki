@@ -3,6 +3,7 @@
 Total: 9 DOGE Only on withdraw<br>
 (8 DOGE for network fee)<br>
 (1 DOGE for gateway fee)<br>
+Minimal transfer 20 DOGE<br>
 ## Website<br>
 https://dogegw.blackturtle.eu
 
