@@ -1,6 +1,6 @@
 # Swap $AFIN to Turtle Network $tAFIN and vice versa
 ## Fees<br>
-### Total Deposit Fee: 1 AFIN
+### Total Withdrawal Fee: 1 AFIN
 No Withdrawl Fee<br>
 Minimum Deposit: > 1 AFIN<br>
 Minimum Withdrawl: > 1 AFIN
