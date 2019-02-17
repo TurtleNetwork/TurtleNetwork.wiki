@@ -33,6 +33,8 @@ Selamat datang ke wiki TurtleNetwork
 7. [SYS](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Syscoin-Gateway:-How-to-swap-$SYS-to-Turtle-Network-$tSYS)
 8. [DASH](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Dash-Gateway:-How-to-swap-$DASH-to-Turtle-Network-$tDASH)
 9. [WGR](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Wagerr-Gateway:-How-to-swap-$WGR-to-Turtle-Network-$tWGR)
+10. [ETH](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Ethereum-Gateway:-How-to-swap-$ETH-to-Turtle-Network-$tETH)
+11. [AFIN](https://github.com/BlackTurtle123/TurtleNetwork/wiki/AFIN-Gateway:-How-to-swap-$AFIN-to-Turtle-Network-$tAFIN)
 
 # Teknis dokumentasi dan tautan
 1. [Pengembangan melalui Turtle Network](https://github.com/BlackTurtle123/TurtleNetwork/wiki/How-to-develop-or-use-Turtle-Network)
