@@ -18,6 +18,7 @@ Welcome to the TurtleNetwork wiki!
 4. [Network chars/schemes used in waves and forks](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Network-chars-used-accross-forks)
 # Dev - Code Snippets
 1. [Turtle Network Code Snippets](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Turtle-Network-Code-Snippets)
+2. [Smart Accounts basic examples](https://github.com/BlackTurtle123/TurtleNetwork/wiki/Smart-Accounts-basic-examples)
 
 
 
