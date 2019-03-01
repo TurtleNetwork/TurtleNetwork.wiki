@@ -30,6 +30,14 @@ scriptsource = 'match tx { \n' + \
 '  case _ => true\n' + \
 '}'
 ```
+
+We could also limit the minimal or maximal amount a transaction need to have. In case we want to make sure each TransferTransaction is bigger then a certain amount, we can use below code example. In the code our amount need to be bigger then 10. 
+```
+scriptsource = 'match tx { \n' + \
+'  case t:TransferTransaction => t.amount > 10\n' + \
+'  case _ => true\n' + \
+'}'
+```
 ## A full example code
 
 ```import pywaves as pw
