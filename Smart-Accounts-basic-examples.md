@@ -12,7 +12,7 @@ With the below code snippet we disallow a certain transaction to happen from the
 
 ```
 scriptsource = 'match tx { \n' + \
-'  case t:Transaction => false\n' + \
+'  case t:TransferTransaction => false\n' + \
 '  case _ => true\n' + \
 '}'
 ```
@@ -23,7 +23,7 @@ Possible kinds of transactions are: Order, ReissueTransaction, BurnTransaction, 
 This means if we also want to exclude BurnTransactions, we can just create a script like below:
 ```
 scriptsource = 'match tx { \n' + \
-'  case t:Transaction => false\n' + \
+'  case t:TransferTransaction => false\n' + \
 '  case t:BurnTransaction => false\n' + \
 '  case _ => true\n' + \
 '}'
@@ -38,7 +38,7 @@ pw.setNode('https://apitnetworktest.blackturtle.eu', 'TurtleNetwork', 'l')
 account = pw.Address(seed='insert seed here')
 print(account)
 scriptsource = 'match tx { \n' + \
-'  case t:Transaction => false\n' + \
+'  case t:TransferTransaction => false\n' + \
 '  case _ => true\n' + \
 '}'
 
