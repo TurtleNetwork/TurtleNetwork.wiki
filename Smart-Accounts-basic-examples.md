@@ -10,6 +10,8 @@ With the below code snippet we disallow a certain transaction to happen from the
 
 **DONT put SetScriptTransaction on false when you want to keep changing or updating the script**
 
+**DONT put Transaction on false when you want to keep changing or updating the script, this will prevent all transactions**
+
 ```
 scriptsource = 'match tx { \n' + \
 '  case t:TransferTransaction => false\n' + \
