@@ -38,6 +38,15 @@ scriptsource = 'match tx { \n' + \
 '  case _ => true\n' + \
 '}'
 ```
+
+We could also limit the transaction based on the amount of TN a certain account has inside it's wallet. In our case we will limit the the transaction if the TN is below a certain amount.
+```
+scriptsource = 'match tx { \n' + \
+'  case t:TransferTransaction => wavesBalance(t.recipient) > 10000000000000000\n' + \
+'  case _ => true\n' + \
+'}'
+```
+
 ## A full example code
 
 ```import pywaves as pw
