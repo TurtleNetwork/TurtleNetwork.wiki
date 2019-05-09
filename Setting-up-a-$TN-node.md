@@ -77,6 +77,8 @@ done with the new 'username' created in 2.3.
 
     -   `sudo apt-get install openjdk-8-jre`
 
+    -   `sudo apt-get install openjdk-8-jdk`
+
     -   **Note.** Oracle JRE 8 with 64-bit version is required
 
 2.  Check the installation with the following command;
@@ -375,6 +377,8 @@ Dibutuhkan TurtleNetwork (TN) untuk sebuah**   | 1 000 TN <br>
 1.   Pasang JRE 1.8 (version 64 bit) dengan perintah berikut;
 
     -   `sudo apt-get install openjdk-8-jre`
+
+    -   `sudo apt-get install openjdk-8-jdk`
 
     -   **Note.** Oracle JRE 8 with 64-bit version is required
 
