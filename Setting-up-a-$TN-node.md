@@ -75,11 +75,7 @@ done with the new 'username' created in 2.3.
 
 1.   Install the JRE 1.8 (64-bit version) with the following commands;
 
-    -   `sudo add-apt-repository -y ppa:webupd8team/java`
-
-    -   `sudo apt-get update`
-
-    -   `sudo apt-get -y install oracle-java8-installer`
+    -   `sudo apt-get install openjdk-8-jre`
 
     -   **Note.** Oracle JRE 8 with 64-bit version is required
 
@@ -103,11 +99,11 @@ done with the new 'username' created in 2.3.
 **Link: Github:**
 <https://github.com/BlackTurtle123/TurtleNetwork/releases>
 
-**Link**: **Explorer**: https://explorer.blackturtle.eu
+**Link**: **Explorer**: https://explorer.turtlenetwork.eu
 
 **Link:** **Gateway**: https://gateway.blackturtle.eu
 
-**Link: Wallet:** https://turtlenetwork.blackturtle.eu <br>
+**Link: Wallet:** https://client.turtlenetwork.eu/ <br>
 
 **Link: Learn VI Editor basics:** https://www.howtogeek.com/102468/a-beginners-guide-to-editing-text-files-with-vi
 
@@ -124,7 +120,7 @@ done with the new 'username' created in 2.3.
 
 4.  Create a wallet on the Turtle Network;
 
-    -   https://turtlenetwork.blackturtle.eu then create 'New Account'
+    -   https://client.turtlenetwork.eu then create 'New Account'
 
     -   **Important**: Save your SEED & password securely and never
         loose.
@@ -167,7 +163,7 @@ done with the new 'username' created in 2.3.
     fully. <br>
  **PS**: you can run the java command in a tmux (http://manpages.ubuntu.com/manpages/xenial/man1/tmux.1.html) or screen (https://help.ubuntu.com/community/Screen) session.
 
-7.  Browse to https://explorer.blackturtle.eu/peers & confirm your node is listed.
+7.  Browse to https://explorer.turtlenetwork.eu/peers & confirm your node is listed.
 
 8.  Edit the TN-mainnet.conf file in /opt/turtle;
 
@@ -302,7 +298,7 @@ done with the new 'username' created in 2.3.
 ===============================
 1.   Review the node log: `tail -f /home/youruser/TN/log/TN.log` (replace 'youruser')
 2.   Check if node has forged any blocks: `grep Forged and applied Block` /home/youruser/TN/log/TN.log (replace 'youruser')
-3.   Turtle Node Reporting: http://statistics.blackturtle.eu/nodes
+3.   Turtle Node Reporting: http://statistics.turtlenetwork.eu/nodes
 
 **Video**
 ===============================
@@ -378,11 +374,7 @@ Dibutuhkan TurtleNetwork (TN) untuk sebuah**   | 1 000 TN <br>
 
 1.   Pasang JRE 1.8 (version 64 bit) dengan perintah berikut;
 
-    -   `sudo add-apt-repository -y ppa:webupd8team/java`
-
-    -   `sudo apt-get update`
-
-    -   `sudo apt-get -y install oracle-java8-installer`
+    -   `sudo apt-get install openjdk-8-jre`
 
     -   **Note.** Oracle JRE 8 with 64-bit version is required
 
@@ -404,11 +396,11 @@ Dibutuhkan TurtleNetwork (TN) untuk sebuah**   | 1 000 TN <br>
 **Link: Github:**
 <https://github.com/BlackTurtle123/TurtleNetwork/releases>
 
-**Link**: **Explorer**: https://explorer.blackturtle.eu
+**Link**: **Explorer**: https://explorer.turtlenetwork.eu
 
 **Link:** **Gateway**: https://gateway.blackturtle.eu
 
-**Link: Wallet:** https://turtlenetwork.blackturtle.eu <br>
+**Link: Wallet:** https://client.turtlenetwork.eu <br>
 
 **Link: Learn VI Editor basics:** https://www.howtogeek.com/102468/a-beginners-guide-to-editing-text-files-with-vi
 
@@ -425,7 +417,7 @@ Dibutuhkan TurtleNetwork (TN) untuk sebuah**   | 1 000 TN <br>
 
 4.  Ciptakan sebuah dompet di Turtle Network;
 
-    -   https://turtlenetwork.blackturtle.eu buat sebuah ' Akun Baru'
+    -   https://client.turtlenetwork.eu buat sebuah ' Akun Baru'
 
     -   **Penting** : Simpan SEED dan password and dan jangan pernah hilang.
 
@@ -461,7 +453,7 @@ Dibutuhkan TurtleNetwork (TN) untuk sebuah**   | 1 000 TN <br>
     fully. <br>
  **PS**: you can run the java command in a tmux (http://manpages.ubuntu.com/manpages/xenial/man1/tmux.1.html) or screen (https://help.ubuntu.com/community/Screen) session.
 
-7.  Telusuri https://explorer.blackturtle.eu/peers & confirm your node is listed.
+7.  Telusuri https://explorer.turtlenetwork.eu/peers & confirm your node is listed.
 
 8.  Edit jaringan utama TN. File Konfigurasi di/opt/turtle;
 
@@ -587,7 +579,7 @@ echo "*** Turtle Network Firewall Complete ***"
 ===============================
 1.   Periksa ulang log node: `tail -f /home/youruser/TN/log/TN.log` (ganti 'youruser')
 2.   Periksa apakah node sudah menempa blok lain dan gunakan Block/home/youruser/TN/log/TN.log(ganti 'youruser:)
-3.   laporan Turtle Node: http://statistics.blackturtle.eu/nodes
+3.   laporan Turtle Node: http://statistics.turtlenetwork.eu/nodes
 
 **Video**
 ===============================
