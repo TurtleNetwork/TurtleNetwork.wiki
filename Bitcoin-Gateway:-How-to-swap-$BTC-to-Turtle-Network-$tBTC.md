@@ -3,6 +3,7 @@
 Total: 0.001 BTC Only on Withdraw<br>
 (0.00060 BTC for network fee)<br>
 (0.00040 BTC for gateway fee)<br>
+Be carefull to send enough so BTC network doesn't see your transaction as dust.
 ## Website<br>
 https://bitcoingw.blackturtle.eu
 ## English
