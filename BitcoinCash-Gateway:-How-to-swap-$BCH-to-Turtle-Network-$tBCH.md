@@ -1,4 +1,8 @@
 # Swap $BCH to Turtle Network $tBCH and vice versa
+## Recover policy <br>
+- 3 days time to open ticket after tx done<br>
+- minimal worth for recovering wrong tokens: 0.01 btc (or 10k units)<br>
+- recovering fee on end-user mistake = 20%<br>
 ## Fees<br>
 Total: 0.0003 BCH Only on withdraw<br>
 (0.0002 BCH for network fee)<br>
