@@ -34,10 +34,10 @@ Full Node on the Turtle Network.
 
   Details                                   | Configuration
   ----------------------------------------- ----------------------
-  **Operating System;**                     | Ubuntu 16.04 <br>
+  **Operating System;**                     | Ubuntu 16.04 or 18.04 <br>
   **Hosting type**                          | VPS <br>
   \- CPU                                    1 CPU vCores <br>
-  \- Memory                                 2 GB Memory <br>
+  \- Memory                                 3 GB Memory <br>
   \- Storage                                50GB (SSD preferred) <br>
   **Configuration;**                        | Static IP Required                              
   **Access;**                               | Root access required <br>
@@ -115,10 +115,10 @@ done with the new 'username' created in 2.3.
 
 3.  Get the required files & configuration;
 
-    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.13.6/TN-all-0.13.6.jar` (replace \*0.13.6.jar with the latest .jar version)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.6/TN-all-0.16.6.jar` (replace \*0.16.6.jar with the latest .jar version)
 
-    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.10.8/TN-mainnet.conf`
-        (replace \*0.10.8 with the latest version)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.2/TN-mainnet.conf`
+        (replace \*0.16.2 with the latest version)
 
 4.  Create a wallet on the Turtle Network;
 
@@ -161,8 +161,7 @@ done with the new 'username' created in 2.3.
             -   remove the '\#' then change seed = \"\" to your ENCODED
                 SEED noted in section 4.
 
-6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.13.6.jar TN-mainnet.conf` & let the blockchain download
-    fully. <br>
+6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.16.6.jar TN-mainnet.conf` & let the blockchain download fully. <br>
  **PS**: you can run the java command in a tmux (http://manpages.ubuntu.com/manpages/xenial/man1/tmux.1.html) or screen (https://help.ubuntu.com/community/Screen) session.
 
 7.  Browse to https://explorer.turtlenetwork.eu/peers & confirm your node is listed.
@@ -280,9 +279,9 @@ done with the new 'username' created in 2.3.
 
 3.  Get the updated files & configuration (Latest releases: https://github.com/BlackTurtle123/TurtleNetwork/releases)
 
-    -   `sudo wget https://github.com/BlackTurtle123/Waves/releases/download/v0.13.6/TN-all-0.13.6.jar` (replace *0.13.6.jar with the latest .jar version)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.6/TN-all-0.16.6.jar` (replace *0.16.6.jar with the latest .jar version)
 
-    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.13.6/TN-mainnet.conf` (replace *0.13.6 with the latest version)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.2/TN-mainnet.conf` (replace *0.16.2 with the latest version)
 
         -   **Note.** Best to manually review for the changes in the
             TN-mainnet.conf than overwriting, as you would need to redo
@@ -294,7 +293,7 @@ done with the new 'username' created in 2.3.
 
     -   `kill -9 PID` (replace PID with your the required process number)
 
-5.  Start the node with the new configuration files: `java -jar TN-all-0.13.6.jar TN-mainnet.conf` (replace TN-all-0.13.6.jar with the latest downloaded version)
+5.  Start the node with the new configuration files: `java -jar TN-all-0.16.6.jar TN-mainnet.conf` (replace TN-all-0.16.6.jar with the latest downloaded version)
 
 **Other Useful Information**
 ===============================
