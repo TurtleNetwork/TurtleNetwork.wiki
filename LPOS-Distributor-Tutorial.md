@@ -126,7 +126,7 @@ node checkPaymentsFile.js (will give a reference to Waves but ignore, we will ch
 node massPayment.js
 
 # Forked LPOSDISTRIBUTOR
-https://github.com/BoxiGod/TurtleNetworkLPoSDistributer
+https://github.com/BoxiGod/TurtleNetworkLPoSDistributer <br>
 https://www.mortysnode.nl/lpos-distribution-from-windows
 
 ------------------------
@@ -260,5 +260,5 @@ node checkPaymentsFile.js (will give a reference to Waves but ignore, we will ch
 node massPayment.js
 
 # Distribusi forked LPOS
-https://github.com/BoxiGod/TurtleNetworkLPoSDistributer
+https://github.com/BoxiGod/TurtleNetworkLPoSDistributer <br>
 https://www.mortysnode.nl/lpos-distribution-from-windows
