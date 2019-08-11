@@ -17,8 +17,8 @@ https://gateway.blackturtle.eu
 ## English
 ### 1. Waves Network to Turtle Network transaction;
    You need to perform a Waves transaction of the TurtleNetwork (TN) asset to the Waves Gateway address 
-   “3PJ33ZasLyhLaFuK4gHGTFSQbpFBP5Entor” with the destination Turtle Network wallet address included as an 
-   attachment.
+   “3PJ33ZasLyhLaFuK4gHGTFSQbpFBP5Entor” with the destination Turtle Network wallet address included in the  
+   Description.
 ### 2. Turtle Network to Waves Network transaction;
 * Step 1: Please insert the Waves wallet address, the TurtleNetwork (TN) asset will be transferred to, in the ‘Waves Address’ section.
 * Step 2: Click ‘Create’, which will request a Turtle Network address for the Gateway. 
