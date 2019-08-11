@@ -7,30 +7,20 @@
 Total 0.09 TN By Withdraw and Deposit<br>
 (0.04 TN for network fee)<br>
 (0.05 TN for gateway fee)<br>
+## Updates<br>
+[Note]: From 11/09/2019 11:30 GMT+2 TN Gateway will only send out TurtleNetwork instead of TurtleNode.
+[Note]: Please don’t send TurtleNode (TN) from Waves Network using the TN Gateway. Any attempt to swap the old TurtleNode token will result in lost and irrecoverable tokens.
+[Note: TN Gateway maintenance change complete & a success] on 11/09/2019 11:30 GMT+2
+[CHANGE]: TurtleNode asset was removed & replaced with TurtleNetwork. ONLY TurtleNetwork (TN) is transferable between Waves & Turtle Network blockchains from now-on.
 ## Website<br>
 https://gateway.blackturtle.eu
 ## English
 ### 1. Waves Network to Turtle Network transaction;
-   You need to perform a Waves transaction of the TurtleNode (TN) asset to the Waves Gateway address 
+   You need to perform a Waves transaction of the TurtleNetwork (TN) asset to the Waves Gateway address 
    “3PJ33ZasLyhLaFuK4gHGTFSQbpFBP5Entor” with the destination Turtle Network wallet address included as an 
    attachment.
 ### 2. Turtle Network to Waves Network transaction;
-* Step 1: Please insert the Waves wallet address, the TurtleNode (TN) asset will be transferred to, in the ‘Waves Address’ section.
+* Step 1: Please insert the Waves wallet address, the TurtleNetwork (TN) asset will be transferred to, in the ‘Waves Address’ section.
 * Step 2: Click ‘Create’, which will request a Turtle Network address for the Gateway. 
-* Step 3: Perform a Turtle Network transaction and transfer the required amount of TurtleNode (TN) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of TurtleNode (TN) assets to your Waves wallet address.
+* Step 3: Perform a Turtle Network transaction and transfer the required amount of TurtleNetwork (TN) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of TurtleNetwork (TN) assets to your Waves wallet address.
 
-## Bahasa
-# Menukar $TN dari platform Waves ke Turtle Network dan sebaliknya
-## Biaya<br>
-Total 0.09 TN untuk Penarikan dan Deposit<br>
-(0.04 TN untuk biaya jaringan)<br>
-(0.05 TN untuk biaya Gerbang)<br>
-## Situs web<br>
-https://gateway.blackturtle.eu
-
-### 1. Transaksi dari Waves Network ke Turtle Network;
-* Langkah 1. Silahkan masukkan alamat dompet Turtle Network, dimana aset Waves akan di pindahkan, ke bagian alamat Turtle Network.
-* Langkah 2. Klik ' Create' yang akan meminta alamat Waves untuk Gerbang.
-* Langkah 3. Lakukan suatu transaksi Waves dan pindahkan sejumlah aset Waves(WAVES) yang dibutuhkan ke alamat yang tercatat di langkah 2, Gerbang akan memindahkan setara jumlah aset Waves (tWAVES) ke alamat dompet Turtle Network anda.
-### 2. Transaksi dari Turtle Network ke Waves.;
-Kamu perlu melakukan sebuah transaksi dari aset Turtle Network ke alamat Gerbang Waves "3PJ33ZasLyhLaFuK4gHGTFSQbpFBP5Entor" dengan tujuan alamat dompet Turtle Network sebagai lampiran.
