@@ -8,10 +8,10 @@ Total 0.09 TN By Withdraw and Deposit<br>
 (0.04 TN for network fee)<br>
 (0.05 TN for gateway fee)<br>
 ## Updates<br>
-[Note]: From 11/09/2019 11:30 GMT+2 TN Gateway will only send out TurtleNetwork instead of TurtleNode.
-[Note]: Please don’t send TurtleNode (TN) from Waves Network using the TN Gateway. Any attempt to swap the old TurtleNode token will result in lost and irrecoverable tokens.
-[Note: TN Gateway maintenance change complete & a success] on 11/09/2019 11:30 GMT+2
-[CHANGE]: TurtleNode asset was removed & replaced with TurtleNetwork. ONLY TurtleNetwork (TN) is transferable between Waves & Turtle Network blockchains from now-on.
+[Note]: From 11/09/2019 11:30 GMT+2 TN Gateway will only send out TurtleNetwork instead of TurtleNode.<br>
+[Note]: Please don’t send TurtleNode (TN) from Waves Network using the TN Gateway. Any attempt to swap the old TurtleNode token will result in lost and irrecoverable tokens.<br>
+[Note: TN Gateway maintenance change complete & a success] on 11/09/2019 11:30 GMT+2.<br>
+[CHANGE]: TurtleNode asset was removed & replaced with TurtleNetwork. ONLY TurtleNetwork (TN) is transferable between Waves & Turtle Network blockchains from now-on.<br>
 ## Website<br>
 https://gateway.blackturtle.eu
 ## English
