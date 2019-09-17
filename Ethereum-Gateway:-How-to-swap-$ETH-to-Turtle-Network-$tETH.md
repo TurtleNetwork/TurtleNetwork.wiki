@@ -18,7 +18,7 @@ You need to perform a Turtle Network transaction of the ETH (tETH) asset to the 
    “3Jbrk85BjtVtEyrVLVVF7yWjKcnGPA6Rk5C” with the destination Ethereum (ETH) wallet address included as an 
    attachment.
 ### 3. Questions;
-Can i use my coins.ph wallet to send Eth to ICO's
+**Can i use my coins.ph wallet to send Eth to ICO's?**
 
 No. We do not currently support sending ETH directly to an Ethereum smart contract, such as those needed for ICOs. If you send ETH for an ICO or other smart contract, we will not be able to retrieve the funds.
 
