@@ -48,6 +48,6 @@ java.lang.NullPointerException: null
 	at java.lang.Thread.run(Thread.java:748)`
 - The tests can't be executed because the issue mentioned above
 ### Expected result
-- the containers can succesfully be started, the tests can be run all against the docker container
+- the containers can succesfully be started, the tests can be run all against the docker container, above error doesn't appear anymore, test results show succeeded or failed.
 ### Reward
 - 150k $TN (current value 0.00557 $USD) = 835,5 $USD
