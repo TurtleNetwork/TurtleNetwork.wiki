@@ -103,9 +103,9 @@ done with the new 'username' created in 2.3.
 
 **Link**: **Explorer**: https://explorer.turtlenetwork.eu
 
-**Link:** **Gateway**: https://gateway.blackturtle.eu
+**Link:** **$TN Gateway**: https://gateway.turtlenetwork.eu
 
-**Link: Wallet:** https://client.turtlenetwork.eu/ <br>
+**Link: Wallet:** https://client.turtlenetwork.eu <br>
 
 **Link: Learn VI Editor basics:** https://www.howtogeek.com/102468/a-beginners-guide-to-editing-text-files-with-vi
 
@@ -115,7 +115,7 @@ done with the new 'username' created in 2.3.
 
 3.  Get the required files & configuration;
 
-    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.6/TN-all-0.16.6.jar` (replace \*0.16.6.jar with the latest .jar version)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v1.1.7/TN-all-1.1.7.jar` (replace \*.jar with the latest .jar version)
 
     -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.2/TN-mainnet.conf`
         (replace \*0.16.2 with the latest version)
@@ -279,7 +279,7 @@ done with the new 'username' created in 2.3.
 
 3.  Get the updated files & configuration (Latest releases: https://github.com/BlackTurtle123/TurtleNetwork/releases)
 
-    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.6/TN-all-0.16.6.jar` (replace *0.16.6.jar with the latest .jar version)
+    -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v1.1.7/TN-all-1.1.7.jar` (replace *.jar with the latest .jar version)
 
     -   `sudo wget https://github.com/BlackTurtle123/TurtleNetwork/releases/download/v0.16.2/TN-mainnet.conf` (replace *0.16.2 with the latest version)
 
@@ -293,7 +293,7 @@ done with the new 'username' created in 2.3.
 
     -   `kill -9 PID` (replace PID with your the required process number)
 
-5.  Start the node with the new configuration files: `java -jar TN-all-0.16.6.jar TN-mainnet.conf` (replace TN-all-0.16.6.jar with the latest downloaded version)
+5.  Start the node with the new configuration files: `java -jar TN-all-1.1.7.jar TN-mainnet.conf` (replace *.jar with the latest downloaded version)
 
 **Other Useful Information**
 ===============================
