@@ -161,7 +161,7 @@ done with the new 'username' created in 2.3.
             -   remove the '\#' then change seed = \"\" to your ENCODED
                 SEED noted in section 4.
 
-6.  Start your node from /opt/turtle directory: `java -jar TN-all-0.16.6.jar TN-mainnet.conf` & let the blockchain download fully. <br>
+6.  Start your node from /opt/turtle directory: `java -jar TN-all-1.1.7.jar TN-mainnet.conf` & let the blockchain download fully. <br>
  **PS**: you can run the java command in a tmux (http://manpages.ubuntu.com/manpages/xenial/man1/tmux.1.html) or screen (https://help.ubuntu.com/community/Screen) session.
 
 7.  Browse to https://explorer.turtlenetwork.eu/peers & confirm your node is listed.
