@@ -1,8 +1,8 @@
 # Swap $TN from Waves Platform to Turtle Network and vice versa
 ## Recover policy <br>
-- 3 days time to open ticket after tx done<br>
-- minimal worth for recovering wrong tokens: 0.01 btc (or 2k units)<br>
-- recovering fee on end-user mistake = 20%<br>
+- Please contact support within 3 days of transfer issue.<br>
+- Minimal amount to recover 2000 $TN.<br>
+- Recovery fee on end-user mistake = 15%.<br>
 ## Fees<br>
 Total 0.09 TN By Withdraw and Deposit<br>
 (0.04 TN for network fee)<br>
