@@ -7,6 +7,7 @@
 Total 0.09 TN By Withdraw and Deposit<br>
 (0.04 TN for network fee)<br>
 (0.05 TN for gateway fee)<br>
+**Note:** Transaction must be higher than 0.09 TN.<br>
 ## Updates<br>
 **[Note]:** From 11/08/2019 11:30 GMT+2 TN Gateway will only send out TurtleNetwork instead of TurtleNode.<br>
 **[Note]: Please don’t send TurtleNode (TN) from Waves Network using the TN Gateway. Any attempt to swap the old TurtleNode token will result in lost and irrecoverable tokens.<br>**
