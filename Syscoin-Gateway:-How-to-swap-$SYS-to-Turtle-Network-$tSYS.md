@@ -1,8 +1,8 @@
 # Swap $SYS to Turtle Network $tSYS and vice versa
 ## Recover policy <br>
-Please contact support within 3 days of transfer issue.
-Minimal amount to recover 200 $SYS.
-Recovery fee on end-user mistake = 15%.
+Please contact support within 3 days of transfer issue.<br>
+Minimal amount to recover 200 $SYS.<br>
+Recovery fee on end-user mistake = 15%.<br>
 ## Fees<br>
 Total: 0.003 SYS Only on withdraw<br>
 (0.001 SYS for network fee)<br>
