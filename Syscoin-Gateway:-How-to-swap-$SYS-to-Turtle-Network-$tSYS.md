@@ -1,8 +1,8 @@
 # Swap $SYS to Turtle Network $tSYS and vice versa
 ## Recover policy <br>
-- 3 days time to open ticket after tx done<br>
-- minimal worth for recovering wrong tokens: 0.01 btc (or 10k units)<br>
-- recovering fee on end-user mistake = 20%<br>
+Please contact support within 3 days of transfer issue.
+Minimal amount to recover 200 $SYS.
+Recovery fee on end-user mistake = 15%.
 ## Fees<br>
 Total: 0.003 SYS Only on withdraw<br>
 (0.001 SYS for network fee)<br>
