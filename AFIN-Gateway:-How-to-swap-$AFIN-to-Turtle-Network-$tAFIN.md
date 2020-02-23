@@ -1,4 +1,6 @@
 # Swap $AFIN to Turtle Network $tAFIN and vice versa
+## Note: AFIN Gateway closed down & not operational <br>
+
 ## Recover policy <br>
 - 3 days time to open ticket after tx done<br>
 - minimal worth for recovering wrong tokens: 0.01 btc (or 10k units)<br>
