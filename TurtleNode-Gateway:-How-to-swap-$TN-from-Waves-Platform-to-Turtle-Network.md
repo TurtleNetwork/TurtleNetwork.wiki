@@ -16,13 +16,13 @@ Total 0.09 TN By Withdraw and Deposit<br>
 ## Website<br>
 https://gateway.turtlenetwork.eu
 
-### 1. To Send $TN to Waves Network, using Turtle Network wallet
+### To Send $TN to Waves Network, using Turtle Network wallet
 
 - Click "SEND"
 - Recipient's Address = 3JwW5ehwdcoP4JwyD7DEcgD9iPmKWCLbCvc
 - Attachment = only insert your Waves Network wallet address
 
-### 2. To Send $TN to Turtle Network, using Waves Network wallet
+### To Send $TN to Turtle Network, using Waves Network wallet
 
 - Click "SEND"
 - Recipient's Address = 3PPCNT4wWpyGyHQ5bkKFi9wyCKP8hbeRkTG
