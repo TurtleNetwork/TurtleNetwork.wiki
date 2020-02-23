@@ -14,8 +14,8 @@ Total 0.09 TN By Withdraw and Deposit<br>
 **[Note: TN Gateway maintenance change complete & a success]** on 11/08/2019 11:30 GMT+2.<br>
 **[CHANGE]:** TurtleNode asset was removed & replaced with TurtleNetwork. ONLY TurtleNetwork (TN) is transferable between Waves & Turtle Network blockchains from now-on.<br>
 ## Website<br>
-https://gateway.blackturtle.eu
-## English
+https://gateway.turtlenetwork.eu
+
 ### 1. To Send $TN to Waves Network, using Turtle Network wallet
 
 - Click "SEND"
