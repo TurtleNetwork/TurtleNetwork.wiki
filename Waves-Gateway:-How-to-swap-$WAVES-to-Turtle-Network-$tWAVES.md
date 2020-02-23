@@ -1,20 +1,21 @@
 # Swap $WAVES to Turtle Network $tWAVES and vice versa
 ## Recover policy <br>
-- 3 days time to open ticket after tx done<br>
-- minimal worth for recovering wrong tokens: 0.01 btc (or 10k units)<br>
-- recovering fee on end-user mistake = 20%<br>
+- Please contact support within 3 days of transfer issue.<br>
+- Minimal amount to recover 10 $WAVES.<br>
+- Recovery fee on end-user mistake = 15%.<br>
 ## Fees<br>
-Total: 0.01 WAVES<br>
+Total: 0.01 WAVES for Deposit & Withdrawal<br>
 (0.002 WAVES for network fee)<br>
 (0.008 WAVES for gateway fee)<br>
 ## Website<br>
-https://wavesgateway.blackturtle.eu
-## English
-### 1. $WAVES to Turtle Network transaction;
-* Step 1: Please insert the Turtle Network wallet address, the Waves (WAVES) asset will be transferred to, in the ‘TurtleNetwork Address’ section.
-* Step 2: Click ‘Create’, which will request a Waves address for the Gateway. 
-* Step 3: Perform a Waves transaction and transfer the required amount of Waves (WAVES) to the generated address noted in Step 2, the Gateway will transfer the equivalent amount of Waves (tWAVES) assets to your Turtle Network wallet address.
-### 2. Turtle Network to $WAVES transaction;
-You need to perform a Turtle Network transaction of the Waves (tWAVES) asset to the Waves Gateway address 
-   “3JbpUeiV6BN9k2cMccKE5LZrrQ8wN44pxWy” with the destination Waves (WAVES) wallet address included as an 
-   attachment.
+https://wavesgw.turtlenetwork.eu
+
+### To Send $WAVES to Waves Network, using Turtle Network wallet. <br>
+- Click "SEND" <br>
+- Recipient's Address = 3JnC8zv13KXnrYpCv3uwDe6sbdX2SHGoWZw <br>
+- Attachment = only insert your Waves Network wallet address <br>
+
+### To Send $WAVES to Turtle Network, using Waves Network wallet <br>
+- Click "SEND" <br>
+- Recipient's Address = 3PEFg8bfRMvztC3PA9K1Rc6oCXreBfxHzJh <br>
+- Description = only insert your Turtle Network wallet address <br>
