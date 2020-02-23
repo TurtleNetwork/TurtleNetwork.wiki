@@ -4,7 +4,7 @@
 - Minimal amount to recover 2000 $TN.<br>
 - Recovery fee on end-user mistake = 15%.<br>
 ## Fees<br>
-Total 0.09 TN By Withdraw and Deposit<br>
+Total 0.09 TN for Deposit & Withdrawal<br>
 (0.04 TN for network fee)<br>
 (0.05 TN for gateway fee)<br>
 **Note:** Transaction must be higher than 0.09 TN.<br>
