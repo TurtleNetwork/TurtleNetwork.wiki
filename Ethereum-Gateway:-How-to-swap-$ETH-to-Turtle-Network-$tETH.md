@@ -7,7 +7,7 @@
 Total: 0.0004 ETH --- DEPOSIT AND WD<br>
 Minimal DEPOSIT AND WD amount: 0.001 ETH
 ## Website<br>
-https://ethgw.blackturtle.eu/static/#/address-factory
+https://ethgw.turtlenetwork.eu
 ## English
 ### 1. $ETH to Turtle Network transaction;
 * Step 1: Please insert the Turtle Network wallet address, the Ethereum (ETH) asset will be transferred to, in the ‘TurtleNetwork Address’ section.
