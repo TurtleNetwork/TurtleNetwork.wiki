@@ -1,7 +1,7 @@
 # Swap $ETH to Turtle Network $tETH and vice versa
 ## Recover policy <br>
 - 3 days time to open ticket after tx done<br>
-- minimal worth for recovering wrong tokens: 0.5ETH<br>
+- minimal worth for recovering wrong tokens: 0.001ETH<br>
 - recovering fee on end-user mistake = 15%<br>
 ## Fees<br>
 Total: 0.0004 ETH --- DEPOSIT AND WD<br>
