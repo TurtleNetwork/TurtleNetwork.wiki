@@ -4,8 +4,8 @@
 - minimal worth for recovering wrong tokens: 0.5ETH<br>
 - recovering fee on end-user mistake = 15%<br>
 ## Fees<br>
-Total: 0.0008 ETH --- Only on Withdrawls<br>
-Minimal WD amount: 0.001 ETH
+Total: 0.0008 ETH --- DEPOSIT AND WD<br>
+Minimal DEPOSIT AND WD amount: 0.001 ETH
 ## Website<br>
 https://ethgw.blackturtle.eu/static/#/address-factory
 ## English
